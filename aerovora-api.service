@@ -1,0 +1,18 @@
+[Unit]
+Description=Aerovora Industries — Production & Fulfillment API
+Documentation=https://intricos777-dot.github.io/aerovora-storefront
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/sin/Projects/aerovora-industries/venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8777
+EnvironmentFile=/home/sin/Projects/aerovora-industries/.env
+WorkingDirectory=/home/sin/Projects/aerovora-industries
+User=sin
+Group=sin
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
