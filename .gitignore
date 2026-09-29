@@ -9,3 +9,6 @@ venv/
 __pycache__/
 *.db
 data/*.db
+
+# unit-file backups from the /home/sin -> livings rewrite
+.bak-*

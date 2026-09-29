@@ -6,11 +6,11 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/home/sin/Projects/aerovora-industries/venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8777
-EnvironmentFile=/home/sin/Projects/aerovora-industries/.env
-WorkingDirectory=/home/sin/Projects/aerovora-industries
-User=sin
-Group=sin
+ExecStart=/home/livings/Projects/aerovora-industries/venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8777
+EnvironmentFile=/home/livings/Projects/aerovora-industries/.env
+WorkingDirectory=/home/livings/Projects/aerovora-industries
+User=livings
+Group=livings
 Restart=always
 RestartSec=10
 
