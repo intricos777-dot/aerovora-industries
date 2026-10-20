@@ -10,5 +10,5 @@ __pycache__/
 *.db
 data/*.db
 
-# unit-file backups from the /home/sin -> livings rewrite
+# unit-file backups from the /home/livings -> livings rewrite
 .bak-*

@@ -5,7 +5,7 @@ from sqlalchemy import create_engine, Column, String, Integer, Float, DateTime, 
 from sqlalchemy.orm import declarative_base, sessionmaker
 import enum
 
-DB_PATH = os.getenv("AEROVORA_DB", "/home/sin/Projects/aerovora-industries/data/aerovora.db")
+DB_PATH = os.getenv("AEROVORA_DB", "/home/livings/Projects/aerovora-industries/data/aerovora.db")
 os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
 
 engine = create_engine(f"sqlite:///{DB_PATH}", connect_args={"check_same_thread": False})
