@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Aerovora Industries — Marketing Execution Console.
 
 Executes the marketing strategies from the campaign plans:

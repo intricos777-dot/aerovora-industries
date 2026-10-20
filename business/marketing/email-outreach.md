@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Farmer Outreach — Email Campaign
 
 ## Segment 1: Greenhouse Operators

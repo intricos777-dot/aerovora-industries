@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Generate Stripe Payment Links for Aerovora product catalog.
 Run after setup-stripe.sh populates products & prices.
 

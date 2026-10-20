@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # Launch Aerovora ads on X (Twitter) and Facebook Marketplace
 # This script generates ad content and prepares posts for scheduling
 #

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # Stripe Product & Price Setup Script for Aerovora Industries
 # Requires: stripe CLI (npm install -g stripe) and STRIPE_API_KEY set
 #

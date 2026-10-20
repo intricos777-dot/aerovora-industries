@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Stripe Setup Guide — Aerovora Industries
 
 ## Step 1: Create a Stripe Account

@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Aerovora Industries — Product Catalog
 
 ## AV-1 Apis Drone Configurations

@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Stripe Product Catalog — Aerovora Industries
 # Upload via: stripe products create --file=this.json (or use the setup script)
 

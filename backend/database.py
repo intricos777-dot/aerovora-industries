@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import os
 from datetime import datetime, timezone
 from sqlalchemy import create_engine, Column, String, Integer, Float, DateTime, Text, JSON, Enum as SAEnum

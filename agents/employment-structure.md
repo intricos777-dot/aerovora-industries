@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # AI & Robotic Agent Employment — Aerovora Industries
 
 Aerovora operates as a fully autonomous company. Every role is filled by an AI or robotic agent, organized into functional divisions under a central Orchestrator AI.
