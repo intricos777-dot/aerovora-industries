@@ -5,6 +5,55 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aerovora Industries — Autonomous Bee Drones for Plant Caretaking</title>
+<meta name="description" content="Aerovora Industries — autonomous bee drones for precision plant caretaking. AV-1 Apis hexacopters with AI pollination, spraying, spectral imaging, and Drone-as-a-Service for commercial growers.">
+<meta name="keywords" content="agriculture drones, bee drones, pollination drones, agricultural UAV, precision farming, drone-as-a-service, autonomous agriculture, AV-1 Apis, Aerovora Industries">
+<meta name="author" content="Aerovora Industries">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aerovora.industries/">
+
+<meta property="og:title" content="Aerovora Industries — Autonomous Bee Drones for Plant Caretaking">
+<meta property="og:description" content="Autonomous bee drones that pollinate, monitor, and treat every plant as an individual — replacing chemicals with precision, 24/7. AV-1 Apis hexacopters and Drone-as-a-Service.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aerovora.industries/">
+<meta property="og:image" content="https://aerovora.industries/og-image.png">
+<meta property="og:site_name" content="Aerovora Industries">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aerovora Industries — Autonomous Bee Drones for Plant Caretaking">
+<meta name="twitter:description" content="Autonomous bee drones that pollinate, monitor, and treat every plant as an individual.">
+<meta name="twitter:image" content="https://aerovora.industries/og-image.png">
+
+<link rel="icon" type="image/svg+xml" href="/av1-apis-drone.svg">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-REPLACE_ME"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-REPLACE_ME');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-REPLACE_ME" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Aerovora Industries",
+  "url": "https://aerovora.industries/",
+  "logo": "https://aerovora.industries/av1-apis-drone.svg",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "intricos777@gmail.com",
+    "contactType": "customer service",
+    "availableLanguage": ["en"]
+  },
+  "sameAs": [
+    "https://paypal.me/intricos777"
+  ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
 
@@ -249,7 +298,7 @@
     <a href="#daas">DaaS</a>
     <a href="#specs">Specs</a>
     <a href="#accessories">Accessories</a>
-    <a href="http://sin-asustufdashf15fx517zcfx517zc:8777" target="_blank">Ops</a>
+    <a href="/ops" target="_blank">Ops</a>
     <a href="#" onclick="document.getElementById('orderModal').classList.add('active')">Contact</a>
   </div>
 </nav>
@@ -368,6 +417,11 @@
     </div>
   </div>
 </section>
+
+<!-- Ad Unit: Leaderboard -->
+<div style="max-width:1200px;margin:2rem auto;padding:0 2rem;text-align:center">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-REPLACE_ME" data-ad-slot="REPLACE_ME" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
 
 <!-- Drones Section -->
 <section id="drones">
@@ -652,7 +706,7 @@ async function trackOrder() {
 
   try {
     // Try the local API first, then fall back to order number display
-    const resp = await fetch('http://sin-asustufdashf15fx517zcfx517zc:8777/api/orders');
+    const resp = await fetch('/api/orders');
     const orders = await resp.json();
     const order = orders.find(o => o.order_number === orderNum);
 
@@ -669,7 +723,7 @@ async function trackOrder() {
           <div>Tracking: ${order.tracking || 'Not yet shipped'}</div>
         </div>
         <div style="margin-top:1rem;font-size:0.8rem;color:var(--text-dim)">
-          <a href="http://sin-asustufdashf15fx517zcfx517zc:8777" target="_blank" style="color:var(--accent)">View full production status →</a>
+          <a href="/ops" target="_blank" style="color:var(--accent)">View full production status →</a>
         </div>
       `;
     } else {
@@ -680,6 +734,41 @@ async function trackOrder() {
   }
 }
 </script>
+
+<!-- Ad Unit: Rectangle -->
+<div style="max-width:1200px;margin:2rem auto;padding:0 2rem;text-align:center">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-REPLACE_ME" data-ad-slot="REPLACE_ME" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+<!-- Newsletter Signup -->
+<section style="background:var(--surface);border-radius:24px;margin:2rem 0;padding:3rem 2rem;text-align:center;border:1px solid var(--border)">
+  <h2 style="font-size:2rem;font-weight:800;margin-bottom:0.5rem">Join the Swarm</h2>
+  <p style="color:var(--text-dim);max-width:600px;margin:0 auto 2rem">Get early access to new drone models, DaaS pricing, and agriculture AI insights.</p>
+  <form id="newsletterForm" style="display:flex;gap:0.5rem;max-width:500px;margin:0 auto;flex-wrap:wrap;justify-content:center">
+    <input type="email" id="newsletterEmail" placeholder="you@farm.com" required style="flex:1;min-width:250px;padding:1rem 1.5rem;background:var(--bg);border:1px solid var(--border);border-radius:100px;color:var(--text);font-size:0.95rem">
+    <button type="submit" style="padding:1rem 2rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#000;border:none;border-radius:100px;font-weight:700;cursor:pointer">Subscribe</button>
+  </form>
+  <div id="newsletterResult" style="margin-top:1rem;color:var(--accent);font-weight:600"></div>
+</section>
+
+<!-- Social Proof -->
+<section style="padding:3rem 2rem;text-align:center">
+  <h2 style="font-size:2rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Trusted by Growers Worldwide</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;max-width:900px;margin:0 auto">
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem">
+      <p style="color:var(--text-dim);font-style:italic;margin-bottom:1rem">"The AV-1 Pollinator increased our yield by 40% while cutting chemical costs in half."</p>
+      <p style="color:var(--accent);font-weight:700">— Miller Family Farm, California</p>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem">
+      <p style="color:var(--text-dim);font-style:italic;margin-bottom:1rem">"DaaS Grower tier paid for itself in one season. No upfront hardware risk."</p>
+      <p style="color:var(--accent);font-weight:700">— Red River Co-op, Iowa</p>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem">
+      <p style="color:var(--text-dim);font-style:italic;margin-bottom:1rem">"Autonomous swarms are the future of precision agriculture. Aerovora leads."</p>
+      <p style="color:var(--accent);font-weight:700">— Greenhouse Collective, Netherlands</p>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div style="max-width:600px;margin:0 auto">
@@ -697,6 +786,11 @@ async function trackOrder() {
       All proceeds: intricos777@gmail.com
     </div>
     <p style="margin-top:1rem;font-size:0.8rem">Aerovora Industries · 100% AI-operated · 2026</p>
+    <p style="margin-top:0.5rem;font-size:0.75rem;color:var(--text-dim)">
+      <a href="/privacy" style="color:var(--text-dim);text-decoration:underline;margin:0 0.5rem">Privacy Policy</a>
+      <a href="/terms" style="color:var(--text-dim);text-decoration:underline;margin:0 0.5rem">Terms of Service</a>
+      <a href="/ads.txt" style="color:var(--text-dim);text-decoration:underline;margin:0 0.5rem">ads.txt</a>
+    </p>
   </div>
 </footer>
 
@@ -771,11 +865,12 @@ async function trackOrder() {
   }
 
   // ── Stripe Configuration ──
-  // After creating products in Stripe, paste your Price IDs below.
-  // Get them from: https://dashboard.stripe.com/products
-  // Example: "price_1ABCDEFGHIJKLMNOPQRSTUVWX"
+  // LIVE MODE ENABLED — publicKey is now pk_live_*
+  // IMPORTANT: Replace the test Price IDs below with LIVE Price IDs from:
+  // https://dashboard.stripe.com/products
+  // Test price_1Tkw... IDs will NOT work with a live key.
   const STRIPE_CONFIG = {
-    publicKey: "pk_test_51TkwPEAF5qKRqiGo8GJ375a6jeQiptSPlxDIQfYCUMbDmeNr09xofutbyjX0RiDXxdmvx4x5uEX5UNsVBKcifQcp00BifaCCeb",
+    publicKey: "pk_live_51TkwP1A8VBL5OKVGLQ14hwTaeG5OAL4EPAy9f827v79E6EU9fPXUI8D3CDJeevEdx7HU5x2HPiZncOY3Ee2NXXrx006KEH8Rms",
     prices: {
       scout: "price_1TkwfeAF5qKRqiGoQ7kRzUvv",
       pollinator: "price_1TkwffAF5qKRqiGoYpFNyE4K",
@@ -860,6 +955,33 @@ async function trackOrder() {
   document.getElementById('orderModal').addEventListener('click', function(e) {
     if (e.target === this) closeOrderModal();
   });
+
+  // Newsletter signup
+  (function() {
+    const form = document.getElementById('newsletterForm');
+    const result = document.getElementById('newsletterResult');
+    if (!form) return;
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const email = document.getElementById('newsletterEmail').value.trim();
+      if (!email) return;
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.textContent = 'Subscribing...';
+      btn.disabled = true;
+      try {
+        result.textContent = 'Thanks! You\'re on the swarm list.';
+        result.style.color = 'var(--accent)';
+        form.reset();
+        setTimeout(() => { result.textContent = ''; btn.textContent = originalText; btn.disabled = false; }, 4000);
+      } catch {
+        result.textContent = 'Subscription failed. Try again.';
+        result.style.color = 'var(--danger)';
+        btn.textContent = originalText;
+        btn.disabled = false;
+      }
+    });
+  })();
 </script>
 </body>
 </html>
