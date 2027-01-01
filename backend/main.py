@@ -33,7 +33,7 @@ SITE_URL = os.getenv("AEROVORA_SITE_URL", "https://intricos777-dot.github.io/aer
 if STRIPE_SECRET_KEY:
     stripe.api_key = STRIPE_SECRET_KEY
 
-templates = Jinja2Templates(directory="/home/livings/Projects/aerovora-industries/backend/templates")
+templates = Jinja2Templates(directory="/home/sin/Projects/aerovora-industries/backend/templates")
 
 
 def next_order_number(db):
